@@ -1,0 +1,48 @@
+{
+  "appName": "Ai Video Generator",
+  "tagline": "",
+  "description": "",
+  "features": [
+    "Browse video templates",
+    "Animate a photo",
+    "Make a slideshow",
+    "Make it your cut",
+    "Save and share"
+  ],
+  "languages": ["en"],
+  "companyName": "TRANQ AI",
+  "companyAddress": "",
+  "contactEmail": "Longbilon631@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "Firebase Analytics",
+    "Google Analytics",
+    "AppLovin MAX",
+    "Meta Audience Network",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": "com.livevideo.ai.generatore.reel",
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "images": [
+    {"file": "assets/img/home.webp", "source": "design", "screen": "S-06-home", "feature": "Browse video templates"},
+    {"file": "assets/img/motion.webp", "source": "design", "screen": "S-24-photo-to-video", "feature": "Animate a photo"},
+    {"file": "assets/img/slideshow.webp", "source": "design", "screen": "S-20-photo-slideshow", "feature": "Make a slideshow"},
+    {"file": "assets/img/editor.webp", "source": "design", "screen": "S-14-video-editor", "feature": "Make it your cut"},
+    {"file": "assets/img/result.webp", "source": "design", "screen": "S-13-result", "feature": "Save and share"},
+    {"file": "assets/img/create.webp", "source": "design", "screen": "S-22-create", "feature": "Browse video templates"},
+    {"file": "assets/img/crop.webp", "source": "design", "screen": "S-10-crop", "feature": "Animate a photo"}
+  ]
+}
